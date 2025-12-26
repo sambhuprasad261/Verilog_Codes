@@ -1,0 +1,36 @@
+do run.do
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 10:26:04 on Jul 18,2025
+# vlog -reportprogress 300 full_adder_bit.v 
+# -- Compiling module full_adder
+# 
+# Top level modules:
+# 	full_adder
+# End time: 10:26:05 on Jul 18,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 10:26:05 on Jul 18,2025
+# vlog -reportprogress 300 full_adder_gen.v 
+# -- Compiling module full_adder
+# -- Compiling module full_adder_gen
+# 
+# Top level modules:
+# 	full_adder_gen
+# End time: 10:26:05 on Jul 18,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 10:26:05 on Jul 18,2025
+# vlog -reportprogress 300 tb_full_adder_gen.v 
+# -- Compiling module full_adder
+# -- Compiling module full_adder_gen
+# -- Compiling module tb_g
+# ** Error: (vlog-13069) tb_full_adder_gen.v(17): near "initial": syntax error, unexpected initial, expecting ';' or ','.
+# ** Error: tb_full_adder_gen.v(22): (vlog-13161) unexpected '$display'
+# ** Error: (vlog-13069) tb_full_adder_gen.v(23): near "end": syntax error, unexpected end.
+# End time: 10:26:05 on Jul 18,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+# ** Error: /pkgs/mentor/questa/2021.3_1/questasim/linux_x86_64/vlog failed.
+# Error in macro ./run.do line 3
+# /pkgs/mentor/questa/2021.3_1/questasim/linux_x86_64/vlog failed.
+#     while executing
+# "vlog tb_full_adder_gen.v"
